@@ -1,0 +1,1617 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>广州 → 吉林松花湖 7天6晚滑雪与雾凇之旅攻略（12.20–12.26）</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --surface-soft: #eef4fa;
+      --ink: #162638;
+      --ink-muted: #52667a;
+      --primary: #1c4e80;
+      --primary-light: #e6f0fa;
+      --accent: #e06d38;
+      --accent-soft: #fdf0e8;
+      --teal: #1f7a6e;
+      --teal-soft: #e6f5f2;
+      --purple: #6b4e9b;
+      --purple-soft: #f2edfa;
+      --gold: #b8821c;
+      --gold-soft: #fcf5e3;
+      --border: #dce5f0;
+      --shadow: 0 10px 28px rgba(20, 42, 68, 0.07);
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Hero Header */
+    .hero {
+      background: linear-gradient(135deg, #0f2944 0%, #1c4e80 55%, #2c6ea3 100%);
+      color: #fff;
+      padding: 48px 20px 64px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(255,255,255,0.14) 0%, transparent 38%),
+        radial-gradient(circle at 85% 30%, rgba(164,212,255,0.18) 0%, transparent 42%);
+      pointer-events: none;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.22);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      letter-spacing: 0.4px;
+      margin-bottom: 16px;
+      backdrop-filter: blur(6px);
+    }
+
+    .hero h1 {
+      font-size: clamp(26px, 4vw, 40px);
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 12px;
+      letter-spacing: -0.3px;
+    }
+
+    .hero-sub {
+      font-size: 15px;
+      color: rgba(255,255,255,0.88);
+      max-width: 760px;
+      margin-bottom: 28px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+    }
+
+    .hero-card {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.18);
+      border-radius: 14px;
+      padding: 14px 16px;
+      backdrop-filter: blur(8px);
+    }
+
+    .hero-card .label {
+      font-size: 12px;
+      color: rgba(255,255,255,0.75);
+      margin-bottom: 4px;
+    }
+
+    .hero-card .val {
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .hero-card .note {
+      font-size: 12px;
+      color: rgba(255,255,255,0.82);
+      margin-top: 2px;
+    }
+
+    /* Sticky Nav */
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255,255,255,0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--ink-muted);
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      transition: all 0.2s;
+    }
+
+    .nav-links a:hover {
+      background: var(--primary-light);
+      color: var(--primary);
+    }
+
+    .pax-toggle {
+      display: inline-flex;
+      align-items: center;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      font-size: 12.5px;
+    }
+
+    .pax-toggle button {
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      padding: 4px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.2s;
+    }
+
+    .pax-toggle button.active {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    /* Main Content */
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+
+    /* Alert / Tips Banner */
+    .tips-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+
+    .tip-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 14px 16px;
+      box-shadow: 0 4px 12px rgba(20, 42, 68, 0.04);
+    }
+
+    .tip-box.warn { border-left-color: var(--accent); }
+    .tip-box.info { border-left-color: var(--teal); }
+
+    .tip-box h3 {
+      font-size: 14.5px;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .tip-box p {
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    /* Section Titles */
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 36px 0 18px;
+    }
+
+    .section-head h2 {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-head p {
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+
+    /* Day Filter Tabs */
+    .day-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .day-tab {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-muted);
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .day-tab:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .day-tab.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(28, 78, 128, 0.25);
+    }
+
+    /* Day Card */
+    .day-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+      overflow: hidden;
+    }
+
+    .day-card.hidden { display: none; }
+
+    .day-header {
+      background: linear-gradient(90deg, #f0f6fc 0%, #ffffff 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 18px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .day-title-group {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .day-badge {
+      background: var(--primary);
+      color: #fff;
+      font-weight: 800;
+      font-size: 14px;
+      padding: 6px 12px;
+      border-radius: 10px;
+      text-align: center;
+      min-width: 72px;
+    }
+
+    .day-meta h3 {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .day-meta .sub {
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .day-budget-pill {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid #f6d4c2;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .day-note {
+      background: #fffaf0;
+      border-bottom: 1px solid #f3e4c3;
+      padding: 10px 22px;
+      font-size: 13px;
+      color: #8a6214;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Timeline Items */
+    .timeline {
+      padding: 18px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .stop-item {
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 16px 18px;
+      background: #fcfdff;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+
+    .stop-item:hover {
+      box-shadow: 0 6px 18px rgba(20, 42, 68, 0.06);
+    }
+
+    .stop-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+
+    .stop-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .time-chip {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      background: var(--surface-soft);
+      padding: 3px 9px;
+      border-radius: 6px;
+    }
+
+    .cat-tag {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 6px;
+    }
+
+    .cat-sight { background: var(--teal-soft); color: var(--teal); }
+    .cat-ski { background: var(--primary-light); color: var(--primary); }
+    .cat-food { background: var(--accent-soft); color: var(--accent); }
+    .cat-bath { background: var(--purple-soft); color: var(--purple); }
+    .cat-trans { background: var(--gold-soft); color: var(--gold); }
+
+    .stop-name {
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .stop-desc {
+      font-size: 13.8px;
+      color: #36495c;
+      margin-bottom: 10px;
+    }
+
+    .stop-metrics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      font-size: 12.8px;
+      color: var(--ink-muted);
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .metric {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .metric strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Bathhouse Cards */
+    .bath-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .bath-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .bath-card.featured {
+      border: 2px solid var(--purple);
+    }
+
+    .ribbon {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      background: var(--purple);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .bath-card h3 {
+      font-size: 17px;
+      font-weight: 800;
+      margin-bottom: 6px;
+      padding-right: 68px;
+    }
+
+    .bath-addr {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      margin-bottom: 10px;
+    }
+
+    .bath-desc {
+      font-size: 13.5px;
+      color: #36495c;
+      margin-bottom: 14px;
+    }
+
+    .bath-meta {
+      background: var(--surface-soft);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 12.5px;
+      display: grid;
+      gap: 5px;
+    }
+
+    .bath-meta div {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .bath-meta span { color: var(--ink-muted); }
+    .bath-meta strong { color: var(--ink); text-align: right; }
+
+    /* Guide Box */
+    .guide-box {
+      margin-top: 18px;
+      background: linear-gradient(135deg, #f6f2fc 0%, #ffffff 100%);
+      border: 1px solid #dfd3f2;
+      border-radius: var(--radius);
+      padding: 18px 22px;
+    }
+
+    .guide-box h4 {
+      font-size: 15.5px;
+      color: var(--purple);
+      margin-bottom: 10px;
+    }
+
+    .guide-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      list-style: none;
+      font-size: 13.2px;
+      color: #3e3552;
+    }
+
+    .guide-list li {
+      background: rgba(255,255,255,0.75);
+      border-radius: 10px;
+      padding: 10px 12px;
+      border: 1px solid #eae2f7;
+    }
+
+    /* Budget Table */
+    .budget-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.8px;
+    }
+
+    th, td {
+      padding: 14px 18px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      background: var(--surface-soft);
+      color: var(--ink-muted);
+      font-size: 12.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+
+    tr:last-child td { border-bottom: none; }
+
+    .budget-total-row {
+      background: #f0f6fc;
+      font-weight: 800;
+      font-size: 15px;
+    }
+
+    .price {
+      color: var(--accent);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    /* Checklist */
+    .checklist-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .check-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .check-card h3 {
+      font-size: 15.5px;
+      margin-bottom: 12px;
+      color: var(--primary);
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      margin-bottom: 9px;
+      font-size: 13.5px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .check-item input {
+      margin-top: 4px;
+      accent-color: var(--primary);
+      width: 15px;
+      height: 15px;
+      cursor: pointer;
+    }
+
+    .check-item.done span {
+      text-decoration: line-through;
+      color: #93a3b5;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--ink-muted);
+      font-size: 12.5px;
+      padding: 28px 20px 44px;
+      border-top: 1px solid var(--border);
+      margin-top: 32px;
+    }
+
+    @media (max-width: 680px) {
+      .hero { padding: 34px 16px 46px; }
+      .day-header, .timeline { padding: 14px 16px; }
+      th, td { padding: 11px 12px; font-size: 13px; }
+      .hide-sm { display: none; }
+    }
+
+    @media print {
+      .sticky-nav, .day-tabs, .pax-toggle { display: none !important; }
+      .day-card { display: block !important; break-inside: avoid; box-shadow: none; }
+      .hero { background: #1c4e80 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero" id="overview">
+    <div class="container">
+      <div class="hero-badge">❄️ 2026年12月20日（周日）– 12月26日（周六）· 7天6晚</div>
+      <h1>广州 → 吉林松花湖滑雪 &amp; 雾凇漫游攻略</h1>
+      <p class="hero-sub">
+        以丰满区「丽芮酒店」为大本营，21–24日每天下午畅滑万科松花湖，上午与其余全天深度打卡雾凇、陨石博物馆、松花江老城美食与地道东北洗浴/真温泉。
+      </p>
+      <div class="hero-grid">
+        <div class="hero-card">
+          <div class="label">✈️ 往返航班（南航）</div>
+          <div class="val">CZ6378 / CZ6275</div>
+          <div class="note">去 09:15–13:25 · 返 18:00–23:00（广州↔长春）</div>
+        </div>
+        <div class="hero-card">
+          <div class="label">🏨 入住大本营</div>
+          <div class="val">吉林市丽芮酒店</div>
+          <div class="note">丰满区台北路5号 · 距松花湖仅约25–35分钟</div>
+        </div>
+        <div class="hero-card">
+          <div class="label">⛷️ 滑雪安排</div>
+          <div class="val">12.21–12.24 每日下午</div>
+          <div class="note">建议11:30出发 · 滑满12:30–16:00日场</div>
+        </div>
+        <div class="hero-card">
+          <div class="label">💰 落地总预算（不含机酒）</div>
+          <div class="val" id="hero-budget">¥3,100 – ¥4,600 / 人</div>
+          <div class="note" id="hero-budget-note">含4天滑雪、美食、洗浴温泉及市内交通</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- STICKY NAV -->
+  <nav class="sticky-nav">
+    <div class="nav-inner">
+      <div class="nav-links">
+        <a href="#overview">行程概览</a>
+        <a href="#itinerary">每日路线</a>
+        <a href="#changbaishan">长白山一日游</a>
+        <a href="#bathhouses">东北洗浴推荐</a>
+        <a href="#budget">预算明细</a>
+        <a href="#checklist">行前清单</a>
+      </div>
+      <div class="pax-toggle" role="group" aria-label="预算人数切换">
+        <button type="button" class="active" data-pax="1">单人预算</button>
+        <button type="button" data-pax="2">双人预算</button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- KEY TIPS -->
+    <section class="tips-grid">
+      <div class="tip-box warn">
+        <h3>⏰ 下午滑雪时间提醒</h3>
+        <p>吉林12月下旬约 <strong>16:00 天黑</strong>。松花湖日场 <strong>08:30–16:00</strong>，16:00–18:00 压雪清场，夜场 <strong>18:00–21:00</strong>（周一夜场可能不开放）。建议每天 11:30 出发，滑满 3.5 小时日场，周二/三/四可酌情加滑夜场。</p>
+      </div>
+      <div class="tip-box info">
+        <h3>❄️ 雾凇“机动置换”法则</h3>
+        <p>每天早 <strong>6:00</strong> 查微信公众号「吉林雾凇」或「吉林市行」的<strong>雾凇晨报</strong>。21–25日哪天预报 <strong>4–5星</strong> 就哪天早起冲「阿什哈达雾凇观赏带」，最佳观赏时间 <strong>7:30–9:30</strong>，10点后阳光升温易脱落。</p>
+      </div>
+      <div class="tip-box">
+        <h3>🏛️ 闭馆日与交通贴士</h3>
+        <p><strong>12月21日（周一）</strong>吉林市博物馆、满族博物馆均闭馆，已自动排至周二/周三。广州飞<strong>长春龙嘉机场</strong>后，直接在机场地下坐城际动车 <strong>30分钟</strong> 直达吉林站（¥22.5），最省心。</p>
+      </div>
+    </section>
+
+    <!-- ITINERARY -->
+    <div class="section-head" id="itinerary">
+      <div>
+        <h2>🗓️ 每日详细路线（含距离 &amp; 预算）</h2>
+        <p>所有距离与打车费均以<strong>吉林市丽芮酒店（丰满区台北路5号）</strong>为基准估算</p>
+      </div>
+    </div>
+
+    <div class="day-tabs" id="dayTabs">
+      <button class="day-tab active" data-day="all">全部 7 天</button>
+      <button class="day-tab" data-day="1">Day 1 · 12.20</button>
+      <button class="day-tab" data-day="2">Day 2 · 12.21</button>
+      <button class="day-tab" data-day="3">Day 3 · 12.22</button>
+      <button class="day-tab" data-day="4">Day 4 · 12.23</button>
+      <button class="day-tab" data-day="5">Day 5 · 12.24</button>
+      <button class="day-tab" data-day="6">Day 6 · 12.25</button>
+      <button class="day-tab" data-day="7">Day 7 · 12.26</button>
+    </div>
+
+    <!-- DAY 1 -->
+    <article class="day-card" data-day="1">
+      <div class="day-header">
+        <div class="day-title-group">
+          <div class="day-badge">DAY 1</div>
+          <div class="day-meta">
+            <h3>12月20日（周日）· 南航 CZ6378 抵吉 · 蓝调夜景与乌拉火锅</h3>
+            <div class="sub">09:15 白云T2 → 13:25 龙嘉T2 · 动车抵吉 · 15:40入住 · 铜锅火锅</div>
+          </div>
+        </div>
+        <div class="day-budget-pill" data-min="130" data-max="180">当日估算：¥130 – ¥180 / 人</div>
+      </div>
+      <div class="day-note">✈️ 航班衔接：13:25落地龙嘉T2，预留约1小时取行李+走地下连廊，建议买 <strong>14:25–14:50</strong> 的动车至吉林站，约15:40即可到丽芮酒店。</div>
+      <div class="timeline">
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">13:25–15:40</span>
+              <span class="cat-tag cat-trans">航班 &amp; 动车</span>
+              <span class="stop-name">CZ6378 落地长春龙嘉 T2 → 龙嘉站动车 → 吉林市丽芮酒店</span>
+            </div>
+          </div>
+          <p class="stop-desc">13:25落地龙嘉T2，取托运行李（雪板在超大行李处领取）后直接走室内地下通道至<strong>龙嘉高铁站</strong>（约10分钟，全程暖气不冷）。乘约 <strong>14:25–14:50</strong> 班次动车30分钟抵吉林站，出西口打车15–20分钟到丽芮酒店办理入住、换防寒装备。</p>
+          <div class="stop-metrics">
+            <span class="metric">📍 距离：<strong>吉林站距酒店约 6.5 km（打车15–20分钟）</strong></span>
+            <span class="metric">💰 预算：<strong>动车 ¥22.5/人 + 打车约 ¥18/车</strong></span>
+          </div>
+        </div>
+
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">16:40–17:40</span>
+              <span class="cat-tag cat-sight">蓝调夜景</span>
+              <span class="stop-name">松花江畔日落蓝调 &amp; 天主教堂外景亮灯</span>
+            </div>
+          </div>
+          <p class="stop-desc">吉林16:00左右日落，休整完出门刚好赶上最美的蓝调时刻！此时博物馆和教堂殿内已闭馆，但<strong>天主教堂院落开放至18:00</strong>，雪后亮灯极有氛围，顺路在松江中路看零下20度不冻江面的薄雾与灯光。</p>
+          <div class="stop-metrics">
+            <span class="metric">📍 距离酒店：<strong>约 4.5 km（打车 12 分钟，约 ¥12）</strong></span>
+            <span class="metric">💰 预算：<strong>免费</strong></span>
+          </div>
+        </div>
+
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">18:00–19:30</span>
+              <span class="cat-tag cat-food">地道美食</span>
+              <span class="stop-name">凤吉园贾家乌拉满族火锅（中华老字号）</span>
+            </div>
+          </div>
+          <p class="stop-desc">省级非遗满族火锅技艺！古法炭火铜锅配醇厚骨汤，必点<strong>古法烤五花、祖方血肠、乌拉酸菜、冻豆腐、鲜切羊肉</strong>。早班机奔波一天，吃完热乎铜锅早点回酒店休息养精蓄锐，迎接明天开滑。</p>
+          <div class="stop-metrics">
+            <span class="metric">📍 距离酒店：<strong>约 4–5 km（打车12–15分钟，车费约 ¥12）</strong></span>
+            <span class="metric">💰 预算：<strong>人均 ¥85 – ¥115</strong></span>
+            <span class="metric">🕒 营业：<strong>10:30 – 21:00</strong></span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- DAY 2 -->
+    <article class="day-card" data-day="2">
+      <div class="day-header">
+        <div class="day-title-group">
+          <div class="day-badge">DAY 2</div>
+          <div class="day-meta">
+            <h3>12月21日（周一）· 老城地标 + 滑雪 Day 1 + 东北洗浴初体验</h3>
+            <div class="sub">北山公园 · 天主教堂 · 新兴园蒸饺 · 松花湖日场 · 盛沐汤泉</div>
+          </div>
+        </div>
+        <div class="day-budget-pill" data-min="660" data-max="920">当日估算：¥660 – ¥920 / 人</div>
+      </div>
+      <div class="day-note">⚠️ 周一提醒：吉林市博物馆、满族博物馆周一闭馆，今天上午安排不闭馆的室外与教堂地标。</div>
+      <div class="timeline">
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">08:30–10:00</span>
+              <span class="cat-tag cat-sight">人文雪景</span>
+              <span class="stop-name">吉林北山公园</span>
+            </div>
+          </div>
+          <p class="stop-desc">始建于清代的吉林地标园林，素有“千山寺庙甲东北”之称。冬天上午人少清净，石阶覆雪、古寺红墙与冰封湖面交映，登顶揽月亭可俯瞰吉林市区全景（注意穿防滑鞋）。</p>
+          <div class="stop-metrics">
+            <span class="metric">📍 距离酒店：<strong>约 6.5 km（打车15–20分钟，约 ¥16）</strong></span>
+            <span class="metric">💰 预算：<strong>免费开放</strong></span>
+            <span class="metric">🕒 开放：<strong>全天（寺庙区约 08:00–16:30）</strong></span>
+          </div>
+        </div>
+
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">10:15–11:00</span>
+              <span class="cat-tag cat-sight">建筑打卡</span>
+              <span class="stop-name">吉林市天主教堂（耶稣圣心堂） &amp; 江城广场</span>
+            </div>
+          </div>
+          <p class="stop-desc">坐落于松花江北岸的百年哥特式砖石建筑，45米尖塔与白雪相衬极出片。殿堂内有24扇法国彩绘玻璃窗，10:00开门入内参观（请保持安静、脱帽），门外江城广场可喂鸽子。</p>
+          <div class="stop-metrics">
+            <span class="metric">📍 距离酒店：<strong>约 4.5 km（打车12分钟，约 ¥12）</strong></span>
+            <span class="metric">💰 预算：<strong>免费，无需预约</strong></span>
+            <span class="metric">🕒 开放：<strong>殿内 10:00–16:00，院落至 18:00</strong></span>
+          </div>
+        </div>
+
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">11:00–11:45</span>
+              <span class="cat-tag cat-food">老字号午餐</span>
+              <span class="stop-name">新兴园饺子馆（始创1893年）</span>
+            </div>
+          </div>
+          <p class="stop-desc">几代吉林人的味觉记忆，离天主教堂和河南街很近。必点<strong>招牌圆笼蒸饺</strong>（皮薄汁足）+ <strong>金奖老式锅包肉</strong>（酸甜酥脆），吃饱碳水正好有力气去滑雪！</p>
+          <div class="stop-metrics">
+            <span class="metric">📍 距离酒店：<strong>约 5 km（就在老城线顺路）</strong></span>
+            <span class="metric">💰 预算：<strong>人均 ¥45 – ¥65</strong></span>
+          </div>
+        </div>
+
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">12:00–16:30</span>
+              <span class="cat-tag cat-ski">滑雪 Day 1</span>
+              <span class="stop-name">万科松花湖滑雪场（日场热身）</span>
+            </div>
+          </div>
+          <p class="stop-desc">中国著名城区国际化雪场，粉雪雪质极佳，初/中/高级雪道配比完善，宽阔的“罗曼蒂克大道”对新手和进阶雪友都非常友好。第一天以找雪感、热身为主，16:00清场后乘车返城。</p>
+          <div class="stop-metrics">
+            <span class="metric">📍 距离酒店：<strong>约 22 km（打车 25–35 分钟，单程约 ¥50）</strong></span>
+            <span class="metric">💰 预算：<strong>雪票+租具约 ¥420 – ¥580/人（自带板约 ¥350–460）</strong></span>
+            <span class="metric">🕒 日场：<strong>08:30 – 16:00</strong></span>
+          </div>
+        </div>
+
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">18:00–21:30</span>
+              <span class="cat-tag cat-bath">东北洗浴</span>
+              <span class="stop-name">盛沐汤泉（丰满区恒山东路126号）</span>
+            </div>
+          </div>
+          <p class="stop-desc">第一天滑完雪大腿酸痛，正是体验东北洗浴的最佳时机！2025年新开的13层豪华汤泉，设施崭新、卫生口碑极高，有暴雨温泉池、2000㎡汗蒸区、水果饮品，泡透后找师傅来一套正宗东北搓澡，晚餐也可直接在馆内解决东北菜。</p>
+          <div class="stop-metrics">
+            <span class="metric">📍 距离酒店：<strong>约 3.5 km（打车 10 分钟，约 ¥10）</strong></span>
+            <span class="metric">💰 预算：<strong>门票 ¥55–89 + 搓澡/餐饮 ≈ 人均 ¥140 – ¥220</strong></span>
+            <span class="metric">🕒 营业：<strong>24小时</strong></span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- DAY 3 -->
+    <article class="day-card" data-day="3">
+      <div class="day-header">
+        <div class="day-title-group">
+          <div class="day-badge">DAY 3</div>
+          <div class="day-meta">
+            <h3>12月22日（周二）· 探秘天外陨石 + 滑雪 Day 2（可选夜场）</h3>
+            <div class="sub">吉林市博物馆（陨石馆） · 世纪广场 · 松花湖滑雪 · 吉林烧烤/朝鲜族风味</div>
+          </div>
+        </div>
+        <div class="day-budget-pill" data-min="550" data-max="880">当日估算：¥550 – ¥880 / 人</div>
+      </div>
+      <div class="timeline">
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">09:30–11:15</span>
+              <span class="cat-tag cat-sight">必逛博物馆</span>
+              <span class="stop-name">吉林市博物馆 &amp; 吉林陨石博物馆</span>
+            </div>
+          </div>
+          <p class="stop-desc">就在丽芮酒店所在的丰满区世纪广场南侧！馆藏1976年降落吉林的世界最大石陨石——<strong>“吉林一号”陨石（重1770公斤）</strong>，沉浸式了解那场震惊世界的陨石雨与吉林历史，非常震撼。</p>
+          <div class="stop-metrics">
+            <span class="metric">📍 距离酒店：<strong>约 3 km（打车 8 分钟，约 ¥9）</strong></span>
+            <span class="metric">💰 预算：<strong>免费（公众号实名预约，11:30–13:00免预约）</strong></span>
+            <span class="metric">🕒 开放：<strong>周二至周日 09:00–16:30（16:00停入）</strong></span>
+          </div>
+        </div>
+
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">11:30–16:30</span>
+              <span class="cat-tag cat-ski">滑雪 Day 2</span>
+              <span class="stop-name">万科松花湖滑雪场（日场 + 可选夜场）</span>
+            </div>
+          </div>
+          <p class="stop-desc">今天雪感渐入佳境！如果体力充沛，强烈建议体验一次<strong>18:00–21:00 的松花湖夜场</strong>（16:00–18:00压雪期间在度假区小镇喝热饮吃简餐），灯光雪道人少宽阔、氛围感拉满。</p>
+          <div class="stop-metrics">
+            <span class="metric">📍 距离酒店：<strong>约 22 km（往返打车约 ¥100/车）</strong></span>
+            <span class="metric">💰 预算：<strong>日场 ¥420–580/人；若加夜场 +¥150–220/人</strong></span>
+          </div>
+        </div>
+
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">18:30 / 21:30</span>
+              <span class="cat-tag cat-food">地道晚餐</span>
+              <span class="stop-name">樱花墅朝鲜族风味餐馆 或 吉林特色烧烤</span>
+            </div>
+          </div>
+          <p class="stop-desc">二选一：想吃特色菜去<strong>樱花墅</strong>（石板豆腐、米肠、辣白菜五花肉、冰爽大冷面）；滑完夜场想撸串解馋，就去本地炭火烧烤店点<strong>大油边、酱油筋、熟筋、烤实蛋</strong>配本地冰啤酒。</p>
+          <div class="stop-metrics">
+            <span class="metric">📍 距离酒店：<strong>约 3–5 km（打车 10–15 分钟，约 ¥12）</strong></span>
+            <span class="metric">💰 预算：<strong>人均 ¥65 – ¥100</strong></span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- DAY 4 -->
+    <article class="day-card" data-day="4">
+      <div class="day-header">
+        <div class="day-title-group">
+          <div class="day-badge">DAY 4</div>
+          <div class="day-meta">
+            <h3>12月23日（周三）· 雾凇奇观（机动）+ 满族文化 + 滑雪 Day 3</h3>
+            <div class="sub">阿什哈达小雾凇岛 · 满族博物馆/文庙 · 松花湖滑雪 · 珲春街夜市</div>
+          </div>
+        </div>
+        <div class="day-budget-pill" data-min="580" data-max="780">当日估算：¥580 – ¥780 / 人</div>
+      </div>
+      <div class="day-note">❄️ 机动提示：早6点看「吉林雾凇」公众号，4–5星即刻出发阿什哈达；若无雾凇则睡到自然醒，直接逛满族博物馆与文庙。</div>
+      <div class="timeline">
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">07:15–09:30</span>
+              <span class="cat-tag cat-sight">自然奇观</span>
+              <span class="stop-name">阿什哈达雾凇观赏带（小雾凇岛 / 万缕银丝）</span>
+            </div>
+          </div>
+          <p class="stop-desc">吉林市区附近<strong>出现五星雾凇频率最高且免费</strong>的宝藏点位！就在丰满区往南方向，离丽芮酒店很近。清晨江雾漫天，9点左右阳光透出时玉树琼枝晶莹剔透，还能拍到“雾凇落花”的绝美慢动作。</p>
+          <div class="stop-metrics">
+            <span class="metric">📍 距离酒店：<strong>约 13 km（打车 20–25 分钟，往返约 ¥70/车）</strong></span>
+            <span class="metric">💰 预算：<strong>免费开放</strong></span>
+            <span class="metric">🕒 最佳时段：<strong>07:30 – 09:30（10点后渐化）</strong></span>
+          </div>
+        </div>
+
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">10:00–11:15</span>
+              <span class="cat-tag cat-sight">历史人文</span>
+              <span class="stop-name">吉林市满族博物馆（王百川居宅）或 吉林文庙</span>
+            </div>
+          </div>
+          <p class="stop-desc">满族博物馆是东北保存完好的民国四合院大宅，系统展示满族民俗、萨满文化与乌拉历史；也可二选一去东北最大的孔庙——<strong>吉林文庙</strong>，红墙飞雪极有古韵。</p>
+          <div class="stop-metrics">
+            <span class="metric">📍 距离酒店：<strong>约 5.5 km（打车 15 分钟，约 ¥15）</strong></span>
+            <span class="metric">💰 预算：<strong>满族博物馆免费 / 文庙约 ¥20–30</strong></span>
+            <span class="metric">🕒 开放：<strong>09:00 – 16:00（周一闭馆）</strong></span>
+          </div>
+        </div>
+
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">11:45–16:30</span>
+              <span class="cat-tag cat-ski">滑雪 Day 3</span>
+              <span class="stop-name">万科松花湖滑雪场（进阶畅滑 + 山顶打卡）</span>
+            </div>
+          </div>
+          <p class="stop-desc">第三天乘高速缆车登顶大青山，在<strong>青山之巅</strong>眺望冰封松花湖全景，打卡网红山顶咖啡屋，继续打磨滑行动作。</p>
+          <div class="stop-metrics">
+            <span class="metric">📍 距离酒店：<strong>约 22 km（往返打车约 ¥100/车）</strong></span>
+            <span class="metric">💰 预算：<strong>雪票+租具约 ¥420 – ¥580/人</strong></span>
+          </div>
+        </div>
+
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">18:30–20:30</span>
+              <span class="cat-tag cat-food">夜市烟火</span>
+              <span class="stop-name">珲春街夜市 / 厦门街美食街</span>
+            </div>
+          </div>
+          <p class="stop-desc">江城烟火气天花板！几百米街区灯火通明，一路逛吃<strong>吉林煎粉、烤冷面、炸串、冻梨、冰糖葫芦、朝鲜族打糕</strong>，也可以在厦门街挑一家口碑小馆吃正餐。</p>
+          <div class="stop-metrics">
+            <span class="metric">📍 距离酒店：<strong>约 3.5–5 km（打车 10–12 分钟，约 ¥12）</strong></span>
+            <span class="metric">💰 预算：<strong>人均 ¥45 – ¥70</strong></span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- DAY 5 -->
+    <article class="day-card" data-day="5">
+      <div class="day-header">
+        <div class="day-title-group">
+          <div class="day-badge">DAY 5</div>
+          <div class="day-meta">
+            <h3>12月24日（周四 · 平安夜）· 东北早市 + 滑雪收官 + 鱼宴大餐</h3>
+            <div class="sub">东市场采买 · 松花湖收官滑行 · 平安夜教堂夜景 · 松花湖三花一岛鱼宴</div>
+          </div>
+        </div>
+        <div class="day-budget-pill" data-min="600" data-max="840">当日估算：¥600 – ¥840 / 人</div>
+      </div>
+      <div class="timeline">
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">09:00–10:45</span>
+              <span class="cat-tag cat-sight">市井体验</span>
+              <span class="stop-name">吉林东市场 / 本地早市</span>
+            </div>
+          </div>
+          <p class="stop-desc">广州朋友一定要逛一次东北冬天的“天然大冰柜”！摊位上直接露天摆放着<strong>冻梨、冻柿子、冻豆腐、粘豆包、红肠、长白山黑木耳、松子</strong>，吃一碗热乎羊汤配烧饼，顺便把伴手礼直接快递寄回广州。</p>
+          <div class="stop-metrics">
+            <span class="metric">📍 距离酒店：<strong>约 5.5 km（打车 15 分钟，约 ¥15）</strong></span>
+            <span class="metric">💰 预算：<strong>早餐小吃 ¥20–30（特产视个人购买）</strong></span>
+          </div>
+        </div>
+
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">11:45–16:30</span>
+              <span class="cat-tag cat-ski">滑雪 Day 4 收官</span>
+              <span class="stop-name">万科松花湖滑雪场（收官畅滑 &amp; 拍雪场大片）</span>
+            </div>
+          </div>
+          <p class="stop-desc">最后一天滑雪，放慢节奏多拍些滑行视频和雪山合影，16:00 收板归还雪具，给这趟4天滑雪画上完美句号。</p>
+          <div class="stop-metrics">
+            <span class="metric">📍 距离酒店：<strong>约 22 km（往返打车约 ¥100/车）</strong></span>
+            <span class="metric">💰 预算：<strong>雪票+租具约 ¥420 – ¥580/人</strong></span>
+          </div>
+        </div>
+
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">18:30–20:30</span>
+              <span class="cat-tag cat-food">平安夜大餐</span>
+              <span class="stop-name">松花湖鱼宴（万事发/米储）或 峰峰菜馆</span>
+            </div>
+          </div>
+          <p class="stop-desc">平安夜安排一顿硬菜！推荐尝吉林名产<strong>松花湖“三花一岛”鱼宴</strong>（鳌花、鳊花、鲫花、岛子鱼，肉质鲜嫩），或去本地人气老牌吉菜<strong>峰峰菜馆</strong>（必点雪衣豆沙、老式锅包肉、酸菜白肉锅）。饭后可绕道天主教堂外看平安夜灯光。</p>
+          <div class="stop-metrics">
+            <span class="metric">📍 距离酒店：<strong>约 4–6 km（打车 12–15 分钟，约 ¥15）</strong></span>
+            <span class="metric">💰 预算：<strong>人均 ¥95 – ¥140</strong></span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- DAY 6 -->
+    <article class="day-card" data-day="6">
+      <div class="day-header">
+        <div class="day-title-group">
+          <div class="day-badge">DAY 6</div>
+          <div class="day-meta">
+            <h3>12月25日（周五 · 全天市区/周边深度疗愈，不滑雪）</h3>
+            <div class="sub">二选一：雾凇岛+雪地真温泉（方案A） / 松花江游船+清水湾洗浴躺平（方案B）</div>
+          </div>
+        </div>
+        <div class="day-budget-pill" data-min="320" data-max="520">当日估算：¥320 – ¥520 / 人</div>
+      </div>
+      <div class="timeline">
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">上午 · 方案A</span>
+              <span class="cat-tag cat-sight">顶流雾凇村</span>
+              <span class="stop-name">雾凇岛（曾通村 / 韩屯）</span>
+            </div>
+          </div>
+          <p class="stop-desc">若前几天还想看更原生态的乡村雪景，今天不赶滑雪，最适合包车/拼车去远一点的雾凇岛！四面环水、满族村落炊烟袅袅，比市区更出片。中午在乌拉街吃地道满族火锅。（如已看够雾凇，上午可改去体验<strong>松花江阿什万缕银丝赏凇游船</strong>）。</p>
+          <div class="stop-metrics">
+            <span class="metric">📍 距离酒店：<strong>约 42 km（车程50–60分钟，拼车往返约 ¥100/人）</strong></span>
+            <span class="metric">💰 预算：<strong>核心景区门票约 ¥50–80（曾通/韩屯村免费）</strong></span>
+          </div>
+        </div>
+
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">下午 · 方案A（推荐）</span>
+              <span class="cat-tag cat-bath">雪地真温泉</span>
+              <span class="stop-name">神农温泉度假村 或 圣德泉亲水度假花园</span>
+            </div>
+          </div>
+          <p class="stop-desc">连滑4天雪后的终极疗愈！两家都是取自地下近 2000–2900 米深层岩层的<strong>62℃ 真温泉</strong>。在零下十几度的室外雪地里泡进热气腾腾的药浴/红酒池，感受“头发结白霜、全身暖洋洋”的冰火两重天！（记得带泳衣）</p>
+          <div class="stop-metrics">
+            <span class="metric">📍 距离酒店：<strong>约 20–25 km（打车 30–40 分钟，单程约 ¥60/车）</strong></span>
+            <span class="metric">💰 预算：<strong>温泉门票约 ¥128 – ¥198 / 人</strong></span>
+            <span class="metric">🕒 营业：<strong>约 09:00 – 21:30</strong></span>
+          </div>
+        </div>
+
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">下午 · 方案B（懒人备选）</span>
+              <span class="cat-tag cat-bath">一站式躺平</span>
+              <span class="stop-name">雾淞清水湾度假酒店（洗浴 + 汗蒸 + 海鲜自助）</span>
+            </div>
+          </div>
+          <p class="stop-desc">如果不想跑郊区，下午直接来吉林老牌地标洗浴中心！2万多平米大空间，泡澡+搓澡+汗蒸+休息大厅看电影+吃一顿丰盛海鲜自助餐，一票到底彻底放空。</p>
+          <div class="stop-metrics">
+            <span class="metric">📍 距离酒店：<strong>约 7 km（打车 15–20 分钟，约 ¥18）</strong></span>
+            <span class="metric">💰 预算：<strong>洗浴+海鲜自助套票 ¥139–189 + 搓澡 ≈ ¥200–260/人</strong></span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- DAY 7 -->
+    <article class="day-card" data-day="7">
+      <div class="day-header">
+        <div class="day-title-group">
+          <div class="day-badge">DAY 7</div>
+          <div class="day-meta">
+            <h3>12月26日（周六）· 半日悠闲补刷 · 南航 CZ6275 返穗</h3>
+            <div class="sub">上午补逛/买特产 · 12:00告别午餐 · 14:15出发 · 18:00 龙嘉T2 → 23:00 白云T2</div>
+          </div>
+        </div>
+        <div class="day-budget-pill" data-min="110" data-max="170">当日估算：¥110 – ¥170 / 人</div>
+      </div>
+      <div class="day-note">✈️ 返程时间卡点：<strong>18:00起飞</strong>，有整整半天可悠闲玩！建议最晚 <strong>14:15–14:30</strong> 从丽芮酒店出发，乘 <strong>15:10–15:35</strong> 动车至龙嘉机场；23:00落地广州白云T2，注意提前安排深夜接机/打车。</div>
+      <div class="timeline">
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">09:30–11:45</span>
+              <span class="cat-tag cat-sight">半日机动</span>
+              <span class="stop-name">补刷雾凇 / 松花江游船 / 河南街老字号特产扫货</span>
+            </div>
+          </div>
+          <p class="stop-desc">18:00 的航班让周六上午非常从容！如果早上恰好出高星雾凇可最后补看一次；或者悠闲逛河南街/商场补买红肠、松子、冻梨伴手礼（退房前整理行李，<strong>12:00前退房并将行李寄存丽芮前台</strong>，也可礼貌询问能否延迟退房至13:30）。</p>
+          <div class="stop-metrics">
+            <span class="metric">📍 距离酒店：<strong>市区内打车 10–15 分钟（约 ¥12）</strong></span>
+            <span class="metric">💰 预算：<strong>逛街免费（伴手礼另计）</strong></span>
+          </div>
+        </div>
+
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">12:00–13:45</span>
+              <span class="cat-tag cat-food">告别正餐</span>
+              <span class="stop-name">宏伟煎粉 / 老郑太太煎粉 + 东北正餐收尾</span>
+            </div>
+          </div>
+          <p class="stop-desc">时间充裕，先来一碗最正宗的吉林街头顶配：外焦里嫩的<strong>煎粉+茶叶蛋</strong>，再把前几天没吃够的<strong>锅包肉、朝鲜族大冷面或老白肉馆</strong>补齐，吃饱喝足再出发去机场！</p>
+          <div class="stop-metrics">
+            <span class="metric">📍 距离酒店：<strong>市区多家分店，打车 10–15 分钟（约 ¥12）</strong></span>
+            <span class="metric">💰 预算：<strong>人均 ¥50 – ¥90</strong></span>
+          </div>
+        </div>
+
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">14:15–18:00</span>
+              <span class="cat-tag cat-trans">返程航班</span>
+              <span class="stop-name">丽芮酒店 → 吉林站动车 → 龙嘉T2（CZ6275 18:00起飞）</span>
+            </div>
+          </div>
+          <p class="stop-desc"><strong>14:15</strong> 回酒店取行李打车去吉林站（约20分钟）→ 乘 <strong>15:10–15:35</strong> 城际动车30分钟抵龙嘉站 → 走地下连廊10分钟到T2航站楼，<strong>16:00–16:15</strong> 办理值机与雪具托运 → <strong>18:00</strong> 乘 CZ6275 飞回广州（<strong>23:00</strong> 落地白云T2，取完行李约23:30，大概率错过地铁末班车，建议提前约车或让家人接机）。</p>
+          <div class="stop-metrics">
+            <span class="metric">📍 距离：<strong>吉林站距酒店约 6.5 km + 动车30分钟至机场</strong></span>
+            <span class="metric">💰 预算：<strong>打车约 ¥18/车 + 动车 ¥22.5/人</strong></span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- CHANGBAISHAN OPTIONAL DAY TRIP -->
+    <div class="section-head" id="changbaishan">
+      <div>
+        <h2>🏔️ 额外可选 · 长白山北坡高铁一日往返</h2>
+        <p>独立备选方案（不覆盖原有7天计划）：建议安排在 <strong>12月25日（周五）</strong> 或挑一个晴朗微风的滑雪日替换</p>
+      </div>
+    </div>
+
+    <article class="day-card" style="border: 2px solid var(--primary);">
+      <div class="day-header" style="background: linear-gradient(90deg, #e8f1fb 0%, #ffffff 100%);">
+        <div class="day-title-group">
+          <div class="day-badge" style="background: #143a61;">可选日</div>
+          <div class="day-meta">
+            <h3>长白山北景区 · 高铁当日往返精华线</h3>
+            <div class="sub">吉林站 ↔ 长白山站（动车最快1小时35分） · 天池主峰 · 长白冰瀑 · 聚龙温泉 · 绿渊潭</div>
+          </div>
+        </div>
+        <div class="day-budget-pill" data-min="600" data-max="650">当日估算：¥600 – ¥650 / 人</div>
+      </div>
+      <div class="day-note">⚠️ 冬季红线：只选<strong>北坡</strong>（免爬1442级雪阶）；须提前在「长白山」官方小程序预约入园时段（建议选 09:30–10:30 或 10:30–11:30）；冬季环保车末班约 <strong>16:00</strong>，务必预留余量。</div>
+      <div class="timeline">
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">06:40–09:50</span>
+              <span class="cat-tag cat-trans">去程高铁</span>
+              <span class="stop-name">丽芮酒店 → 吉林站 → 长白山站 → 北景区游客集散中心</span>
+            </div>
+          </div>
+          <p class="stop-desc">早 <strong>06:40</strong> 从丽芮酒店打车去吉林站，乘早班高铁 <strong>C1303（07:35–09:22）</strong> 或 <strong>D549（08:16–09:51）</strong> 直达长白山站（车程 1小时35–47分）。出站打车约 15 分钟即达北景区游客集散中心，刷身份证/人脸入园乘班线车+环保车上山。</p>
+          <div class="stop-metrics">
+            <span class="metric">📍 距离：<strong>高铁约 1.6 小时 + 出站打车 15 分钟</strong></span>
+            <span class="metric">💰 预算：<strong>去程高铁 ¥98/人 + 两段打车约 ¥45/车</strong></span>
+          </div>
+        </div>
+
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">10:30–12:00</span>
+              <span class="cat-tag cat-sight">核心必冲</span>
+              <span class="stop-name">长白山天池主峰（按“先高后低”优先登顶）</span>
+            </div>
+          </div>
+          <p class="stop-desc">入园后先坐越野<strong>倒站车</strong>盘山冲顶！上午光线最干净、起雾概率最低。冬季火山口天池冰封覆雪呈蓝白色，十六峰雾凇环绕极为震撼。（注：山顶风大极寒，约 -25°C ~ -30°C，如遇大风天池临时关闭，山下景点照常开放）。</p>
+          <div class="stop-metrics">
+            <span class="metric">💰 预算：<strong>北坡门票 ¥105 + 环保车 ¥85 + 班线车 ¥35 + 倒站车 ¥80（合计约 ¥305/人）</strong></span>
+            <span class="metric">🕒 倒站车：<strong>冬季检票截止约 14:30，末班下撤约 15:30</strong></span>
+          </div>
+        </div>
+
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">12:30–14:00</span>
+              <span class="cat-tag cat-sight">冰瀑 &amp; 温泉</span>
+              <span class="stop-name">长白瀑布 &amp; 聚龙温泉群</span>
+            </div>
+          </div>
+          <p class="stop-desc">从天池下撤后乘环保车直达瀑布区。冬季 68 米落差的长白瀑布凝结成巨型蓝白冰瀑；旁边聚龙温泉群数十眼 80°C+ 火山自溢温泉热气蒸腾，与白雪形成绝美雾凇！必尝现煮<strong>温泉鸡蛋</strong>（蛋白嫩滑蛋黄流心，约 ¥10/3个）。</p>
+          <div class="stop-metrics">
+            <span class="metric">💰 预算：<strong>已含在北坡联票内；温泉鸡蛋/简餐约 ¥30–50</strong></span>
+            <span class="metric">⏱️ 建议时长：<strong>约 1.5 小时</strong></span>
+          </div>
+        </div>
+
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">14:15–15:15</span>
+              <span class="cat-tag cat-sight">雪景碧潭</span>
+              <span class="stop-name">绿渊潭（&amp; 视时间选去小天池）</span>
+            </div>
+          </div>
+          <p class="stop-desc">碧绿潭水配冰挂雪松，20–30 分钟即可轻松逛完拍照。时间宽裕可顺路打卡小天池；<strong>地下森林</strong>往返徒步需 1.5 小时，14:30 后建议直接跳过，保证 15:30–16:00 前顺利乘环保车出景区。</p>
+          <div class="stop-metrics">
+            <span class="metric">💰 预算：<strong>已含在北坡联票内</strong></span>
+            <span class="metric">🕒 撤离红线：<strong>16:00 前务必坐上出景区环保车</strong></span>
+          </div>
+        </div>
+
+        <div class="stop-item">
+          <div class="stop-top">
+            <div class="stop-title-wrap">
+              <span class="time-chip">16:33–19:55</span>
+              <span class="cat-tag cat-trans">返程高铁</span>
+              <span class="stop-name">二道白河镇（可选晚餐）→ 长白山站 → 吉林站 → 丽芮酒店</span>
+            </div>
+          </div>
+          <p class="stop-desc">出景区打车 15 分钟返长白山站。想早回市区可选 <strong>16:33（C1358 → 18:07抵吉）</strong> 或 <strong>16:47（C1338 → 18:23抵吉）</strong>；想在二道白河镇吃顿朝鲜族烤肉/铁锅炖再走，可选 <strong>17:48（C1362 → 19:22抵吉）</strong> 或 <strong>18:15（D8084 → 19:55抵吉）</strong>，晚间轻松回到丽芮酒店休息。</p>
+          <div class="stop-metrics">
+            <span class="metric">📍 距离：<strong>高铁约 1小时35–40分 + 吉林站回酒店15分钟</strong></span>
+            <span class="metric">💰 预算：<strong>返程高铁 ¥98/人 + 晚餐/打车约 ¥60–100</strong></span>
+          </div>
+        </div>
+      </div>
+      <div class="guide-box" style="margin: 0 22px 20px; border-radius: 12px;">
+        <h4>🧭 长白山冬季一日往返 4 条防坑贴士</h4>
+        <ul class="guide-list">
+          <li><strong>1. 看天气挑日子：</strong>提前 2–3 天盯长白山天气预报，优先挑晴朗微风日前往，天池开放概率最高。</li>
+          <li><strong>2. 提前约票：</strong>微信搜索「长白山」官方小程序实名分时预约，每日 18:00 放票，旺季建议提前 3–5 天锁票。</li>
+          <li><strong>3. 极寒顶配保暖：</strong>主峰风力极大，务必佩戴<strong>护脸面罩、雪镜/墨镜、防风厚手套</strong>，脚底和手机背面贴足暖宝宝。</li>
+          <li><strong>4. 自备干粮保温杯：</strong>景区内餐饮选择有限，带些巧克力、牛肉干、自热米饭和热饮随时补充能量。</li>
+        </ul>
+      </div>
+      <div class="guide-box" style="margin: 0 22px 20px; border-radius: 12px; background: linear-gradient(135deg, #eef6fc 0%, #ffffff 100%); border-color: #c8def2;">
+        <h4 style="color: var(--primary);">🌤️ 天池开放与天气实时查询指南</h4>
+        <ul class="guide-list">
+          <li style="border-color: #d6e6f5;"><strong>1. 提前 2–3 天看预测（挑日子）：</strong>关注微信公众号<strong>「长白山气象台」</strong>，专门看主峰/北景区的<strong>风力与降雪</strong>（别只看手机自带的安图县/二道白河镇天气，山顶与山下温差和风力极大）。</li>
+          <li style="border-color: #d6e6f5;"><strong>2. 当天实时查是否开放（最权威）：</strong>每天早上约 <strong>08:00–08:30</strong> 刷微信公众号<strong>「长白山」</strong>或小程序<strong>「长白山 / 长白山一机游」</strong>公告栏；也可致电官方热线 <strong>400-000-6789</strong>（08:00–19:00）。</li>
+          <li style="border-color: #d6e6f5;"><strong>3. 肉眼看实时现场：</strong>早 8:30 后在抖音 / 小红书 / 微信视频号搜索<strong>「长白山天池直播」</strong>或<strong>「长白山实时」</strong>，直接看山顶有没有大雾风雪，最直观。</li>
+          <li style="border-color: #d6e6f5;"><strong>4. 高铁卡点 &amp; 退票兜底：</strong>优先买 <strong>08:16（D549）</strong>，若早 8 点前发布暴雪/大风封山可直接退改；入园后若天池临时关闭，<strong>80元倒站车票支持无手续费原路退票</strong>，山下瀑布/聚龙泉/绿渊潭照常开放。</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- BATHHOUSES -->
+    <div class="section-head" id="bathhouses">
+      <div>
+        <h2>♨️ 吉林市东北洗浴中心 &amp; 真温泉推荐</h2>
+        <p>按距丽芮酒店远近与体验风格精选 4 家高口碑场馆</p>
+      </div>
+    </div>
+
+    <section class="bath-grid">
+      <div class="bath-card featured">
+        <span class="ribbon">离酒店最近 · 首推</span>
+        <div>
+          <h3>盛沐汤泉</h3>
+          <div class="bath-addr">📍 丰满区恒山东路126号</div>
+          <p class="bath-desc">2025年新开业，13层高颜值新派汤泉，卫生口碑极佳。亮点包括省内特色暴雨温泉池、光影隧道、2000㎡汗蒸休闲区与免费水果饮品，设施非常新。</p>
+        </div>
+        <div class="bath-meta">
+          <div><span>距丽芮酒店</span><strong>约 3.5 km · 打车10分钟（¥10）</strong></div>
+          <div><span>参考预算</span><strong>门票 ¥55–89 / 含搓澡约 ¥150–220</strong></div>
+          <div><span>建议时间</span><strong>Day 2 滑完雪晚上顺路去</strong></div>
+          <div><span>是否带泳衣</span><strong>不需要（男女分浴全裸泡）</strong></div>
+        </div>
+      </div>
+
+      <div class="bath-card">
+        <div>
+          <h3>喜澡温泉度假生活馆</h3>
+          <div class="bath-addr">📍 丰满区恒山东路附近</div>
+          <p class="bath-desc">同样在丰满区，主打现代极简美学设计，空间精致有格调、拍照出片，整体氛围相比传统大澡堂更安静年轻化，适合情侣、闺蜜放松。</p>
+        </div>
+        <div class="bath-meta">
+          <div><span>距丽芮酒店</span><strong>约 3–4 km · 打车10分钟（¥10）</strong></div>
+          <div><span>参考预算</span><strong>含搓澡/休闲约 ¥130 – ¥220</strong></div>
+          <div><span>建议时间</span><strong>任意滑雪日晚上</strong></div>
+          <div><span>是否带泳衣</span><strong>不需要（男女分浴全裸泡）</strong></div>
+        </div>
+      </div>
+
+      <div class="bath-card">
+        <div>
+          <h3>雾淞清水湾度假酒店</h3>
+          <div class="bath-addr">📍 吉林市城区</div>
+          <p class="bath-desc">吉林市老牌地标级大型洗浴中心（2万多㎡），主打“洗浴 + 汗蒸 + 休闲影院 + 海鲜自助餐”一站式体验，想感受最典型的东北洗浴吃喝玩乐一条龙选这家。</p>
+        </div>
+        <div class="bath-meta">
+          <div><span>距丽芮酒店</span><strong>约 7 km · 打车15–20分钟（¥18）</strong></div>
+          <div><span>参考预算</span><strong>洗浴+自助 ¥139–189 / 含搓澡约 ¥200–260</strong></div>
+          <div><span>建议时间</span><strong>Day 6 不滑雪的下午躺平</strong></div>
+          <div><span>是否带泳衣</span><strong>洗浴区不需要</strong></div>
+        </div>
+      </div>
+
+      <div class="bath-card">
+        <div>
+          <h3>神农温泉 / 圣德泉</h3>
+          <div class="bath-addr">📍 吉林市郊区（4A级温泉景区）</div>
+          <p class="bath-desc">取自地下 1980–2900 米深层岩层，出水 62℃，富含矿物质的<strong>天然真温泉</strong>。拥有几十种功能泡池，最大魅力是在零下十几度的室外雪地里露天泡汤！</p>
+        </div>
+        <div class="bath-meta">
+          <div><span>距丽芮酒店</span><strong>约 20–25 km · 打车35分钟（¥60）</strong></div>
+          <div><span>参考预算</span><strong>门票约 ¥128 – ¥198 / 人</strong></div>
+          <div><span>建议时间</span><strong>Day 6 下午专程前往</strong></div>
+          <div><span>是否带泳衣</span><strong>✅ 室外男女混泡，必须带泳衣</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="guide-box">
+      <h4>💡 给广州朋友的“东北洗浴防尴尬”入门指南</h4>
+      <ul class="guide-list">
+        <li><strong>1. 手牌就是通行证：</strong>进门换公共拖鞋领手牌，馆内搓澡、按摩、点餐全部刷手牌记账，出门统一结算，不用带钱包手机进浴区。</li>
+        <li><strong>2. 灵魂搓澡别害羞：</strong>东北洗浴讲究先泡15分钟再搓澡。上搓澡床前跟师傅说一句<strong>“我是南方来的第一次搓，麻烦轻点”</strong>，师傅都会特别照顾，加个奶浴/红酒搓更滑嫩。</li>
+        <li><strong>3. 泡完别急着走：</strong>搓完换上店里免费的宽松汗蒸服，去休息大厅体验盐房/玉石汗蒸、吃冻梨水果、点份锅包肉、看场电影，这才是完整仪式感！</li>
+      </ul>
+    </div>
+
+    <!-- BUDGET -->
+    <div class="section-head" id="budget">
+      <div>
+        <h2>💰 行程总预算明细（落地消费估算）</h2>
+        <p id="budget-subtitle">以下为<strong>单人</strong>参考预算（不含广州往返长春机票及丽芮酒店6晚房费；切换顶部右上角可查看双人总计）</p>
+      </div>
+    </div>
+
+    <section class="budget-card">
+      <table>
+        <thead>
+          <tr>
+            <th>消费类别</th>
+            <th>包含项目明细</th>
+            <th class="hide-sm">备注说明</th>
+            <th>预估金额</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>⛷️ 松花湖滑雪（4天）</strong></td>
+            <td>4天日场雪票（含索道/基础雪具）+ 可选1场夜场</td>
+            <td class="hide-sm">自带雪板可省约 ¥400；如需请教练另计约 ¥600–900/半天</td>
+            <td class="price" data-min="1680" data-max="2540">¥1,680 – ¥2,540</td>
+          </tr>
+          <tr>
+            <td><strong>🍲 吉林地道美食（7天）</strong></td>
+            <td>乌拉火锅、蒸饺锅包肉、烧烤、朝鲜族菜、鱼宴、夜市小吃、早午餐</td>
+            <td class="hide-sm">吉林物价实惠，每天正餐+小吃丰俭由人</td>
+            <td class="price" data-min="650" data-max="950">¥650 – ¥950</td>
+          </tr>
+          <tr>
+            <td><strong>♨️ 东北洗浴 &amp; 真温泉</strong></td>
+            <td>1次市区新派洗浴搓澡（盛沐）+ 1次雪地真温泉/清水湾</td>
+            <td class="hide-sm">含门票、搓澡及馆内基础餐饮</td>
+            <td class="price" data-min="280" data-max="480">¥280 – ¥480</td>
+          </tr>
+          <tr>
+            <td><strong>🚕 市内打车 &amp; 机场高铁</strong></td>
+            <td>龙嘉机场往返动车 + 4天松花湖往返打车 + 市区景点/雾凇交通</td>
+            <td class="hide-sm">双人同行打车费AA可省近一半</td>
+            <td class="price" data-min="450" data-max="620" data-shared="true">¥450 – ¥620</td>
+          </tr>
+          <tr>
+            <td><strong>🏛️ 市区景点门票</strong></td>
+            <td>陨石博物馆、北山、天主教堂、满族馆、阿什哈达均免费</td>
+            <td class="hide-sm">仅雾凇岛核心景区/文庙/游船可能产生少量门票</td>
+            <td class="price" data-min="0" data-max="120">¥0 – ¥120</td>
+          </tr>
+          <tr class="budget-total-row">
+            <td><strong>合计（落地不含机酒）</strong></td>
+            <td colspan="2">按单人独立打车估算；如2人结伴同行，交通摊薄后人均更省</td>
+            <td class="price" id="table-total">¥3,060 – ¥4,710</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- CHECKLIST -->
+    <div class="section-head" id="checklist">
+      <div>
+        <h2>🎒 广州出发 · 行前打包与实用清单</h2>
+        <p>支持直接点击勾选，进度自动保存在当前浏览器中</p>
+      </div>
+    </div>
+
+    <section class="checklist-grid">
+      <div class="check-card">
+        <h3>🧥 极寒防风穿搭（零下10°C ~ 20°C）</h3>
+        <label class="check-item"><input type="checkbox" data-id="c1"><span>长款防风羽绒服 + 保暖抓绒/羊毛内搭</span></label>
+        <label class="check-item"><input type="checkbox" data-id="c2"><span>加绒防滑雪地靴 + 羊毛厚袜（多备几双）</span></label>
+        <label class="check-item"><input type="checkbox" data-id="c3"><span>护耳雷锋帽 / 毛线帽 + 防风围巾 + 触屏防水手套</span></label>
+        <label class="check-item"><input type="checkbox" data-id="c4"><span>暖宝宝（贴脚底 + 贴手机背面防止低温关机）</span></label>
+      </div>
+
+      <div class="check-card">
+        <h3>⛷️ 滑雪 &amp; 洗浴专属物品</h3>
+        <label class="check-item"><input type="checkbox" data-id="c5"><span>速干保暖内衣（切忌纯棉，出汗后冷）+ 滑雪长袜</span></label>
+        <label class="check-item"><input type="checkbox" data-id="c6"><span>护脸面罩、滑雪手套、雪镜（雪服雪板可在雪场租）</span></label>
+        <label class="check-item"><input type="checkbox" data-id="c7"><span>泳衣 + 手机防水袋（如去神农/圣德泉室外温泉必带）</span></label>
+        <label class="check-item"><input type="checkbox" data-id="c8"><span>高保湿面霜、润唇膏、护手霜（东北室内地暖极干）</span></label>
+      </div>
+
+      <div class="check-card">
+        <h3>📱 必关注公众号 &amp; 提前预约</h3>
+        <label class="check-item"><input type="checkbox" data-id="c9"><span>关注「吉林雾凇」/「吉林市行」（每日6点看雾凇晨报）</span></label>
+        <label class="check-item"><input type="checkbox" data-id="c10"><span>关注「吉林市博物馆」公众号预约陨石展厅</span></label>
+        <label class="check-item"><input type="checkbox" data-id="c11"><span>提前买动车票：12.20 龙嘉→吉林（14:25–14:50）；12.26 吉林→龙嘉（15:10–15:35）</span></label>
+        <label class="check-item"><input type="checkbox" data-id="c12"><span>提前在官方/美团/携程比价预订松花湖雪票，并安排好12.26 23:00广州白云T2深夜接机/打车</span></label>
+        <label class="check-item"><input type="checkbox" data-id="c13"><span>如去长白山：关注「长白山气象台」+「长白山」小程序查天池开放并提前预约北坡门票</span></label>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>吉林松花湖 7天6晚冬日行程攻略 · 价格、开放时间及雪场夜场政策可能随当季天气与官方通知微调，出行前建议二次核实。</p>
+  </footer>
+
+  <script>
+    // 1. Day Tabs Filter
+    const dayTabs = document.querySelectorAll('.day-tab');
+    const dayCards = document.querySelectorAll('.day-card[data-day]');
+
+    dayTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        dayTabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        const target = tab.dataset.day;
+        dayCards.forEach(card => {
+          if (target === 'all' || card.dataset.day === target) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // 2. Pax (1人 / 2人) Budget Switcher
+    const paxButtons = document.querySelectorAll('.pax-toggle button');
+    const dayPills = document.querySelectorAll('.day-budget-pill');
+    const priceCells = document.querySelectorAll('tbody .price[data-min]');
+    const tableTotal = document.getElementById('table-total');
+    const heroBudget = document.getElementById('hero-budget');
+    const budgetSubtitle = document.getElementById('budget-subtitle');
+
+    function fmt(n) {
+      return '¥' + Math.round(n).toLocaleString('zh-CN');
+    }
+
+    function updateBudgets(pax) {
+      const unit = pax === 1 ? ' / 人' : ' / 2人';
+      dayPills.forEach(pill => {
+        const min = Number(pill.dataset.min) * pax;
+        const max = Number(pill.dataset.max) * pax;
+        pill.textContent = `当日估算：${fmt(min)} – ${fmt(max)}${unit}`;
+      });
+
+      let sumMin = 0;
+      let sumMax = 0;
+      priceCells.forEach(cell => {
+        const isShared = cell.dataset.shared === 'true';
+        // 打车费双人同行时大约按1.25倍（高铁票x2，打车费共享）
+        const factor = isShared && pax === 2 ? 1.25 : pax;
+        const min = Math.round(Number(cell.dataset.min) * factor);
+        const max = Math.round(Number(cell.dataset.max) * factor);
+        sumMin += min;
+        sumMax += max;
+        cell.textContent = `${fmt(min)} – ${fmt(max)}`;
+      });
+
+      tableTotal.textContent = `${fmt(sumMin)} – ${fmt(sumMax)}`;
+      heroBudget.textContent = `${fmt(sumMin)} – ${fmt(sumMax)}${unit}`;
+      budgetSubtitle.innerHTML = pax === 1
+        ? '以下为<strong>单人</strong>参考预算（不含广州往返长春机票及丽芮酒店6晚房费；切换顶部右上角可查看双人总计）'
+        : '以下为<strong>双人合计</strong>参考预算（已自动按2人同行摊薄市内打车费，不含往返机票及酒店房费）';
+    }
+
+    paxButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        paxButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        updateBudgets(Number(btn.dataset.pax));
+      });
+    });
+
+    // 3. Persistent Checklist
+    const STORAGE_KEY = 'jilin_ski_trip_checklist_v1';
+    let saved = {};
+    try {
+      saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    } catch (e) {}
+
+    document.querySelectorAll('.check-item input').forEach(box => {
+      const id = box.dataset.id;
+      if (saved[id]) {
+        box.checked = true;
+        box.closest('.check-item').classList.add('done');
+      }
+      box.addEventListener('change', () => {
+        saved[id] = box.checked;
+        box.closest('.check-item').classList.toggle('done', box.checked);
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
+        } catch (e) {}
+      });
+    });
+  </script>
+</body>
+</html>
